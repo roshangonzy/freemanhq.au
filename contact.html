@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Book a free 20-minute phone consultation with Brian Freeman for personal adventure coaching, or enquire about international speaking and guided expeditions." />
+  <meta name="theme-color" content="#08090a" />
+  <title>Get in Touch | FreemanHQ — Book a Phone Call or Speaking Enquiry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="nav nav--solid" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="FreemanHQ home">
+        <img class="brand-logo" src="assets/freemanhq-logo.png" alt="FreemanHQ" />
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Coaching</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="about.html">About Brian</a>
+        <a href="writing.html">Writing</a>
+        <a href="team.html">Our Team</a>
+        <a class="nav-cta" href="contact.html" aria-current="page">Get in Touch</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html"><span class="mi">01</span>Adventure Coaching</a>
+    <a href="speaking.html"><span class="mi">02</span>Public Speaking</a>
+    <a href="about.html"><span class="mi">03</span>About Brian</a>
+    <a href="writing.html"><span class="mi">04</span>Writing</a>
+    <a href="team.html"><span class="mi">05</span>Our Team</a>
+    <a href="contact.html" aria-current="page"><span class="mi">06</span>Get in Touch</a>
+  </div>
+
+  <main id="top">
+    <section class="page-masthead">
+      <div class="wrap">
+        <span class="eyebrow">Start a Conversation</span>
+        <h1>Get in touch with Brian</h1>
+        <p>Book a free 20-minute private phone call to discuss personal adventure coaching, enquire about international speaking (including <em>The Surgeon and The Soldier</em>), or register interest in FreemanHQ guided expeditions.</p>
+      </div>
+    </section>
+
+    <section class="section" id="invite">
+      <div class="wrap enquiry">
+        <div class="enquiry-copy">
+          <span class="eyebrow">Direct Personal Response</span>
+          <h2>Give us your brief</h2>
+          <p>Share your goal, preferred phone number and time zone — Brian will reply personally to arrange a convenient time to speak.</p>
+          <ul class="call-highlights">
+            <li><strong>Phone-only consultations:</strong> Private 1-on-1 phone calls (or free WhatsApp voice calls for international clients). No video calls required.</li>
+            <li><strong>Coaching options:</strong> Free 20-min intro call · Discovery Session (A$195) · Personal Coaching (from A$495/mo) · Elite Expedition Mentoring.</li>
+            <li><strong>Speaking &amp; Guiding:</strong> Individual keynotes, <em>The Surgeon and The Soldier</em> with Dr Andrew Graham, and Kokoda, Kilimanjaro &amp; Everest Base Camp guided expeditions.</li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <form id="enquiry-form" action="send-enquiry.php" method="post">
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Website</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Your name *</label>
+                <input autocomplete="name" id="name" name="name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email address *</label>
+                <input autocomplete="email" id="email" name="email" required type="email" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone / WhatsApp number *</label>
+                <input autocomplete="tel" id="phone" name="phone" required type="tel" placeholder="+61 / +44 / +1 ..." />
+              </div>
+              <div class="field">
+                <label for="timezone">Country &amp; time zone *</label>
+                <input id="timezone" name="timezone" required placeholder="e.g. Sydney AEST, London GMT, New York EST" />
+              </div>
+              <div class="field">
+                <label for="event-type">I’m interested in *</label>
+                <select id="event-type" name="event_type" required>
+                  <option value="Free 20-minute introductory phone call" selected>Free 20-minute introductory phone call</option>
+                  <option value="Adventure Discovery Session (A$195)">Adventure Discovery Session (A$195)</option>
+                  <option value="Personal Adventure Coaching (From A$495/month)">Personal Adventure Coaching (From A$495/month)</option>
+                  <option value="Elite Expedition Mentoring">Elite Expedition Mentoring (Custom)</option>
+                  <option value="Public Speaking">Public Speaking</option>
+                  <option value="The Surgeon and The Soldier (Keynote)">The Surgeon and The Soldier (Keynote)</option>
+                  <option value="International Adventure Guiding">International Adventure Guiding (Register Interest)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="call-window">Preferred days / call window</label>
+                <input id="call-window" name="call_window" placeholder="e.g. Weekday mornings or evenings local time" />
+              </div>
+              <div class="field">
+                <label for="organisation">Organisation (if applicable)</label>
+                <input autocomplete="organization" id="organisation" name="organisation" />
+              </div>
+              <div class="field">
+                <label for="audience">Adventure goal or event location</label>
+                <input id="audience" name="audience" placeholder="e.g. Everest Base Camp, Camino, conference in Sydney" />
+              </div>
+              <div class="field full">
+                <label for="details">What would you like help with?</label>
+                <textarea id="details" name="details" placeholder="Share your target timeframe, group size, experience level or questions"></textarea>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="button" id="enquiry-submit" type="submit">Send Request</button>
+              <a class="email-link" href="mailto:brian@freemanhq.au?cc=roshan.gonzy%40gmail.com&amp;subject=FreemanHQ%20Enquiry">Email Brian directly</a>
+            </div>
+            <p class="form-success" id="form-success" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>FreemanHQ · Brian Freeman · Australia</span>
+      <div class="footer-links">
+        <a href="index.html">Coaching</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="about.html">About Brian</a>
+        <a href="writing.html">Writing</a>
+        <a href="team.html">Our Team</a>
+        <a href="contact.html">Get in Touch</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>
